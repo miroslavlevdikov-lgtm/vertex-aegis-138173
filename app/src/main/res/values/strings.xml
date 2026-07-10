@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Vertex Aegis</string>
+
+    <!-- shared -->
+    <string name="price">£%1$.2f</string>
+    <string name="app_tagline">Everyday Essentials, Expertly Chosen</string>
+
+    <!-- top bar titles -->
+    <string name="top_bar_home_title">Vertex Aegis</string>
+    <string name="top_bar_cart_title">Your Basket</string>
+    <string name="top_bar_checkout_title">Secure Checkout</string>
+    <string name="top_bar_orders_title">Order History</string>
+    <string name="top_bar_settings_title">Preferences</string>
+    <string name="top_bar_product_details_title">Item Overview</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="bottom_bar_nav_item_home_title">Discover</string>
+    <string name="bottom_bar_nav_item_cart_title">Basket</string>
+    <string name="bottom_bar_nav_item_orders_title">History</string>
+    <string name="bottom_bar_nav_item_settings_title">Preferences</string>
+
+    <!-- onboarding screen -->
+    <string name="page_1_title">Curated Picks, Every Aisle</string>
+    <string name="page_2_title">Compare, Then Commit</string>
+    <string name="page_3_title">Tracked From Door to Door</string>
+    <string name="page_1_description">Our merchandising team hand-checks every listing before it reaches you — from pantry staples to tech essentials — so quality is never a guessing game.</string>
+    <string name="page_2_description">Filter by category, weigh up detailed specs, and read the full story behind each item before it lands in your basket.</string>
+    <string name="page_3_description">Every order ships with live tracking and a dispatch guarantee, so you always know exactly when it lands on your doorstep.</string>
+    <string name="next_button_title">Continue</string>
+    <string name="start_button_title">Enter Store</string>
+    <string name="skip_button_title">Skip Intro</string>
+
+    <!-- home/products screen   -->
+    <string name="products_state_empty_primary_text">Nothing on the shelves right now</string>
+    <string name="home_header_greeting">Find your next favourite</string>
+    <string name="home_section_featured">Spotlight Picks</string>
+    <string name="home_section_categories">Browse Aisles</string>
+    <string name="home_section_all_products">Full Catalogue</string>
+    <string name="category_chip_all">Everything</string>
+
+    <!-- product details screen   -->
+    <string name="product_details_state_empty_primary_text">This listing has been taken down</string>
+    <string name="product_image_description">Product photo</string>
+    <string name="button_add_to_cart_label">Add To Basket</string>
+    <string name="product_details_description_heading">Overview</string>
+    <string name="product_details_features_heading">What Makes It Worth It</string>
+    <string name="product_details_feature_1">Independently quality-checked before dispatch</string>
+    <string name="product_details_feature_2">Responsibly sourced from vetted suppliers</string>
+    <string name="product_details_feature_3">30-day hassle-free returns</string>
+    <string name="product_details_feature_4">Tracked delivery within 2–4 working days</string>
+    <string name="product_details_feature_5">Packaging made from recycled materials</string>
+
+    <!-- cart screen -->
+    <string name="cart_state_empty_primary_text">Your basket is looking light</string>
+    <string name="button_place_order_label">Secure This Order • £%1$.2f</string>
+    <string name="increase_quantity_icon_description">Increase quantity</string>
+    <string name="decrease_quantity_icon_description">Decrease quantity</string>
+    <string name="delete_item_icon_description">Remove item</string>
+    <string name="cart_summary_subtotal_label">Merchandise Subtotal</string>
+    <string name="cart_summary_delivery_label">Shipping</string>
+    <string name="cart_summary_delivery_value">On Us</string>
+    <string name="cart_summary_total_label">Amount Due</string>
+
+    <!-- orders screen -->
+    <string name="orders_state_empty_primary_text">No history yet — your first order starts here</string>
+    <string name="order_number">Reference #%1$s</string>
+    <string name="order_customer">Shipped to: %1$s %2$s</string>
+    <string name="order_status_label">Dispatched</string>
+
+    <!-- checkout screen -->
+    <string name="checkout_header_title">Almost There</string>
+    <string name="checkout_header_subtitle">Tell us where to send your order.</string>
+    <string name="checkout_text_field_first_name">Given Name</string>
+    <string name="checkout_text_field_last_name">Family Name</string>
+    <string name="checkout_text_field_email">Contact Email</string>
+    <string name="checkout_email_invalid_message">That email address doesn\'t look right</string>
+    <string name="button_confirm_order_label">Authorise Payment</string>
+
+    <!-- checkout dialog -->
+    <string name="checkout_dialog_title">You\'re All Set!</string>
+    <string name="checkout_dialog_order_number">Reference #%1$s</string>
+    <string name="checkout_dialog_customer_label">Shipping to</string>
+    <string name="checkout_dialog_total_label">Charged</string>
+    <string name="checkout_dialog_processing_message">Vertex Aegis is preparing your parcel now — expect dispatch confirmation within 24 hours.</string>
+    <string name="checkout_dialog_confirm_button">See Order History</string>
+
+    <!-- settings screen -->
+    <string name="settings_screen_about_section_title">Application</string>
+    <string name="settings_screen_company_label">Storefront</string>
+    <string name="settings_screen_version_label">Build</string>
+    <string name="company_name">Vertex Aegis</string>
+    <string name="app_version">1.0.0</string>
+    <string name="settings_footer_text">© 2026 Vertex Aegis. All rights reserved.</string>
+
+    <!-- clear cart dialog -->
+    <string name="clear_cart_dialog_title">Empty Your Basket?</string>
+    <string name="clear_card_dialog_text">Every item currently saved will be removed. This can\'t be undone.</string>
+    <string name="button_confirm_clear_cart_title">Empty It</string>
+    <string name="button_cancel_clear_cart_title">Keep Items</string>
+
+    <string name="category_pantry">Pantry</string>
+    <string name="category_tech">Tech</string>
+    <string name="category_apparel">Apparel</string>
+    <string name="category_living">Living</string>
+    <string name="category_wellness">Wellness</string>
+</resources>
